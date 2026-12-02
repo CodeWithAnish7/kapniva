@@ -242,3 +242,21 @@ details p a,.doc a{color:var(--gold)!important;text-decoration:underline}
 .desc{margin-top:14px;color:var(--ink);font-size:14.5px}
 @media(max-width:960px){.p-grid{grid-template-columns:repeat(2,1fr)}.kn-prod{grid-template-columns:1fr}}
 @media(max-width:560px){.p-grid{gap:14px}.p-body h3{font-size:15px}.kn-box{padding:24px}}
+
+/* ---- colour gallery (swipe) + store page ---- */
+.gal-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:18px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.gal-track::-webkit-scrollbar{display:none}
+.gal-track img{flex:0 0 100%;width:100%;aspect-ratio:4/5;object-fit:cover;scroll-snap-align:center}
+.gal-dots{display:flex;justify-content:center;gap:6px;margin-top:10px}
+.gal-dots i{width:8px;height:8px;border-radius:50%;background:var(--edge)}
+.gal-dots i.on{background:var(--gold-bright)}
+.tg-btn{border:2px solid transparent;cursor:pointer;font-family:inherit}
+.tg-btn.on{border-color:var(--gold-bright);background:#fff}
+.shop-link{text-decoration:underline;color:inherit}
+a.shop-card{text-decoration:none;color:inherit;transition:.3s}
+a.shop-card:hover{transform:translateY(-4px)}
+.store-head{display:grid;grid-template-columns:260px 1fr;gap:28px;margin:22px 0 30px;align-items:center}
+.store-photo{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:22px;background:var(--gold-soft)}
+.store-info h1{font-size:clamp(28px,4vw,40px);margin-bottom:8px}
+.store-info .meta{margin:4px 0}
+@media(max-width:700px){.store-head{grid-template-columns:1fr}.store-photo{max-width:260px}}
