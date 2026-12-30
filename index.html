@@ -13,7 +13,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%2324140D'/%3E%3Ctext x='50' y='70' font-size='64' text-anchor='middle' fill='%23D4A94F' font-family='Georgia'%3EK%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -51,15 +51,7 @@
     </div>
     <div class="phone-wrap">
       <div class="float f1">&#10004; Verified seller</div>
-      <div class="phone"><div class="screen">
-        <div class="s-loc">&#128205;<span>Shopping in<b>Your city</b></span></div>
-        <div class="s-search">&#128269; Search shirts, kurtas, jeans...</div>
-        <div class="s-chips"><span>All</span><span>Men</span><span>Women</span><span>T-Shirts</span></div>
-        <div class="s-hero"><span>Local store</span></div>
-        <div class="s-row"><i></i><span><b>Cotton Shirt</b><small>Local store</small></span></div>
-        <div class="s-row"><i style="background:linear-gradient(135deg,#E9D3A0,#A1887F)"></i><span><b>Festive Kurta</b><small>Local store</small></span></div>
-        <div class="s-nav"><span>Home</span><span>Cart</span><span>Orders</span><span>Profile</span></div>
-      </div></div>
+      <div class="phone"><div class="screen"><img class="app-shot" src="images/app-home.jpg" alt="KapNiva app home screen" width="640" height="1301" loading="eager"></div></div>
       <div class="float f2">&#128274; Price locked</div>
     </div>
   </div>
@@ -69,13 +61,13 @@
   <div class="container">
     <div class="head-row reveal">
       <div><span class="eyebrow">Shop by style</span><h2 class="sec-title">Find your look from <em>local stores</em></h2></div>
-      <p>Menswear, womenswear, everyday tees and the styles trending in your city, all from stores near you.</p>
+      <p>Menswear, womenswear, everyday tees and kids' clothing, all from stores near you.</p>
     </div>
     <div class="coll-grid">
       <div class="coll ph-women reveal"><div class="tags"><span>Women</span><span class="g">Local stores</span></div><h3>Women's Wear</h3><p>Kurtas, dresses and festive styles.</p><div class="go"><span>Explore</span><span>&rarr;</span></div></div>
       <div class="coll ph-men reveal"><div class="tags"><span>Men</span><span class="g">Local stores</span></div><h3>Men's Wear</h3><p>Shirts, kurtas and everyday essentials.</p><div class="go"><span>Explore</span><span>&rarr;</span></div></div>
       <div class="coll ph-tees reveal"><div class="tags"><span>T-Shirts</span><span class="g">Everyday</span></div><h3>T-Shirts</h3><p>Comfortable tees for every day.</p><div class="go"><span>Explore</span><span>&rarr;</span></div></div>
-      <div class="coll ph-trend reveal"><div class="tags"><span class="g">Trending</span></div><h3>Trending Now</h3><p>What people in your city are picking.</p><div class="go"><span>Explore</span><span>&rarr;</span></div></div>
+      <div class="coll ph-trend reveal"><div class="tags"><span>Kids</span><span class="g">Local stores</span></div><h3>Kids' Wear</h3><p>Comfortable clothes for little ones.</p><div class="go"><span>Explore</span><span>&rarr;</span></div></div>
     </div>
   </div>
 </section>
@@ -92,7 +84,7 @@
 </section>
 
 
-<section id="home-products-section" style="display:none">
+<section id="home-products-section" class="section-alt" style="display:none">
   <div class="container">
     <div class="head-row reveal show"><div><span class="eyebrow">Fresh arrivals</span><h2 class="sec-title">New from <em>local stores</em></h2></div><p>The latest styles added by stores in your city.</p></div>
     <div class="p-grid" id="home-products"></div>
@@ -100,7 +92,7 @@
   </div>
 </section>
 
-<section id="how">
+<section id="how" class="section-alt">
   <div class="container">
     <div class="center reveal"><span class="eyebrow">How it works</span><h2 class="sec-title">Four steps to your <em>neighbourhood wardrobe</em></h2><p>From the shop's shelf to your doorstep.</p></div>
     <div class="steps" style="margin-top:46px">
@@ -122,7 +114,7 @@
         <li><span class="ic">&#10004;</span><div><b>Verified sellers only</b><span>Every shop is checked before it can sell on KapNiva.</span></div></li>
         <li><span class="ic">&#128274;</span><div><b>Price locked at order time</b><span>The price and delivery charge are fixed when you place the order.</span></div></li>
         <li><span class="ic">&#128273;</span><div><b>Secure delivery code</b><span>A one-time code that only you can share confirms delivery.</span></div></li>
-        <li><span class="ic">&#8617;</span><div><b>Cancel before acceptance</b><span>Cancel your order any time before the seller accepts it.</span></div></li>
+        <li><span class="ic">&#8617;</span><div><b>Easy cancel &amp; returns</b><span>Cancel until your order is shipped. Returns can be requested within 48 hours of delivery.</span></div></li>
       </ul>
     </div>
     <div class="panel reveal">
@@ -139,9 +131,10 @@
   <div class="container">
     <div class="center reveal"><span class="eyebrow">Clarity &amp; assurance</span><h2 class="sec-title">Frequently Asked <em>Questions</em></h2><p>Everything you need to know about shopping on KapNiva.</p></div>
     <div class="faq reveal">
-      <details><summary>Is the KapNiva app available?</summary><p>The app is coming soon. This website is an information page until launch.</p></details>
+      <details><summary>Is the KapNiva app available?</summary><p>The Android app is coming soon. This website is an information page until launch.</p></details>
       <details><summary>How do I become a seller?</summary><p>Create a seller account in the app, submit your shop details and a photo of your shop, and our team verifies your shop before you can sell. See the <a href="sellers.html">seller page</a> for details.</p></details>
-      <details><summary>Can I cancel an order?</summary><p>Yes, you can cancel before the seller accepts the order. After that, please contact support. Read our <a href="refund.html">cancellation policy</a>.</p></details>
+      <details><summary>Can I cancel an order?</summary><p>Yes, you can cancel an order until it is shipped, and paid orders are refunded to the original payment method. Returns can be requested within 48 hours of delivery. Read our <a href="refund.html">cancellation policy</a>.</p></details>
+      <details><summary>How do payments and refunds work?</summary><p>You can pay online securely through Razorpay, or choose cash on delivery where available. Refunds for online payments go back to your original payment method in 5&ndash;7 working days. See the <a href="refund.html">refund policy</a>.</p></details>
       <details><summary>What is the delivery code?</summary><p>It is a one-time code you share with the delivery person only when you have received your order. It protects you from orders marked delivered by mistake.</p></details>
       <details><summary>How do I contact KapNiva?</summary><p>Write to us at <a href="mailto:kapniva@gmail.com">kapniva@gmail.com</a> or visit the <a href="contact.html">contact page</a>.</p></details>
     </div>
