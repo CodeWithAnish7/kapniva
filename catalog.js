@@ -28,8 +28,9 @@ function productCard(p){
   const old = p.discount > 0 ? `<s>${money(p.price)}</s>` : "";
   return `<article class="p-card reveal show" data-id="${esc(p.id)}" tabindex="0">
     <div class="p-img">${img}${off}</div>
-    <div class="p-body"><small>${esc(p.shopName||"Local store")}${p.city? " &middot; "+esc(p.city):""}</small>
-    <h3>${esc(p.name)}</h3><div class="price"><b>${money(p.finalPrice)}</b>${old}</div></div></article>`;
+    <div class="p-body">${p.category?`<span class="p-cat">${esc(p.category)}</span>`:""}
+    <h3>${esc(p.name)}</h3><small>${esc(p.shopName||"Local store")}${p.city? " &middot; "+esc(p.city):""}</small>
+    <div class="p-foot"><div class="price"><b>${money(p.finalPrice)}</b>${old}</div><span class="p-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span></div></div></article>`;
 }
 function firstColorImg(p){
   const m=p.colorImages||{}; for(const k of Object.keys(m)){ if(m[k]&&m[k][0]) return m[k][0]; } return "";
@@ -37,7 +38,7 @@ function firstColorImg(p){
 
 function shopCard(s){
   const logo = safeUrl(s.logo) ? `<img src="${esc(s.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<div class="ph sm">K</div>`;
-  return `<a class="shop-card" href="store.html?id=${esc(safeId(s.id))}">${logo}<b>${esc(s.name)}</b><small>${esc(s.city||"")}${s.category?" &middot; "+esc(s.category):""}</small><small>${Number(s.productCount)||0} products</small></a>`;
+  return `<a class="shop-card" href="store.html?id=${esc(safeId(s.id))}"><div class="sc-img">${logo}<span class="sc-ver">&#10003; Verified</span></div><div class="sc-body"><h3>${esc(s.name)}</h3><small>${esc(s.city||"")}${s.category?" &middot; "+esc(s.category):""}</small><div class="sc-foot"><span>${Number(s.productCount)||0} products</span><b>View store &rarr;</b></div></div></a>`;
 }
 
 // ----- popups -----

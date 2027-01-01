@@ -8,11 +8,11 @@
 <meta property="og:title" content="Contact | KapNiva">
 <meta property="og:description" content="Contact KapNiva for support, seller verification and business enquiries.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#24140D">
+<meta name="theme-color" content="#3B1F12">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%2324140D'/%3E%3Ctext x='50' y='70' font-size='64' text-anchor='middle' fill='%23D4A94F' font-family='Georgia'%3EK%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -21,32 +21,60 @@
     <a href="index.html" class="logo"><span class="logo-mark">K</span>KapNiva</a>
     <button class="menu-btn" aria-label="Menu">&#9776;</button>
     <nav class="nav-links">
-      <a href="index.html#how" class="">How it works</a>
-      <a href="shop.html" class="">Shop</a>
-      <a href="sellers.html" class="">For sellers</a>
+      <a href="index.html#how">How It Works</a>
+      <a href="shop.html">Shop</a>
+      <a href="sellers.html">For Sellers</a>
       <a href="index.html#faq">FAQ</a>
       <a href="contact.html" class="active">Contact</a>
-      <span class="pill">App coming soon</span>
+      <span class="pill"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg> App Coming Soon</span>
     </nav>
   </div>
 </header>
+
 <main>
-<div class="page-hero"><div class="container"><span class="eyebrow">Contact</span><h1>We are here to help</h1><p>For support, seller verification, number change requests or business enquiries, write to us.</p></div></div>
-<div class="container" style="padding-bottom:90px">
-  <div class="contact-card reveal">
-    <h3 style="font-size:22px;margin-bottom:8px">Email us</h3>
-    <p style="color:rgba(255,247,240,.72);margin-bottom:14px">We reply to every message as soon as we can.</p>
-    <a class="mail" href="mailto:kapniva@gmail.com">kapniva@gmail.com</a>
-    <div class="note" style="margin-top:24px">When you write, please include your registered mobile number and shop name (for sellers) so we can help faster.</div>
+<div class="page-hero"><div class="container">
+  <span class="chip"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2.2"/><path d="M4 7.5l8 6 8-6"/></svg> Contact</span>
+  <h1>We are here to <em>help</em></h1>
+  <p>For support, seller verification, number change requests or business enquiries, write to us.</p>
+</div></div>
+<section style="padding-top:8px;padding-bottom:20px">
+  <div class="container contact-grid">
+    <div class="c-card reveal">
+      <div class="c-top"><div><h3>Email us</h3><p>We reply to every message as soon as we can.</p></div><span class="icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2.2"/><path d="M4 7.5l8 6 8-6"/></svg></span></div>
+      <div class="mail-box"><a class="mail" href="mailto:kapniva@gmail.com">kapniva@gmail.com</a><button type="button" class="copy-btn" id="copy-mail"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M15.5 8.5V6A1.5 1.5 0 0014 4.5H6A1.5 1.5 0 004.5 6v8A1.5 1.5 0 006 15.5h2.5"/></svg> <span>Copy</span></button></div>
+      <div class="c-note"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8v.2"/></svg><span>When you write, please include your registered mobile number and shop name (for sellers) so we can help faster.</span></div>
+      <div class="c-meta"><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6.5-5.6 6.5-11a6.5 6.5 0 10-13 0C5.5 15.4 12 21 12 21z"/><circle cx="12" cy="10" r="2.3"/></svg> Bhopal, Madhya Pradesh</span></div>
+    </div>
+    <form class="c-card reveal" id="contact-form" novalidate>
+      <span class="eyebrow">Write to us</span>
+      <h3>Send a message</h3>
+      <p class="f-label">What is this about?</p>
+      <div class="topics" id="topics">
+        <button type="button" class="fchip on" data-t="Support">Support</button>
+        <button type="button" class="fchip" data-t="Seller Verification">Seller Verification</button>
+        <button type="button" class="fchip" data-t="Number Change">Number Change</button>
+        <button type="button" class="fchip" data-t="Business Enquiry">Business Enquiry</button>
+      </div>
+      <div class="f-row">
+        <label>Your name<input id="f-name" type="text" maxlength="80" placeholder="e.g. Aarav Sharma" autocomplete="name"></label>
+        <label>Mobile number or email<input id="f-contact" type="text" maxlength="80" placeholder="+91 98XXX XXXXX" autocomplete="off"></label>
+      </div>
+      <label>Shop name (optional, for sellers)<input id="f-shop" type="text" maxlength="80" placeholder="e.g. Zari Boutique, Bhopal"></label>
+      <label>Message<textarea id="f-msg" rows="4" maxlength="1500" placeholder="Tell us how we can help..."></textarea></label>
+      <p class="f-error" id="f-error" role="alert"></p>
+      <button type="submit" class="btn btn-dark">Send Message <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="f-hint">This opens your email app with the message ready to send.</p>
+    </form>
   </div>
-</div>
+</section>
 </main>
+
 <footer class="site-footer">
   <div class="container" style="width:100%">
     <div class="foot-grid">
       <div>
         <a href="index.html" class="logo"><span class="logo-mark">K</span>KapNiva</a>
-        <p style="max-width:300px;font-size:14.5px">Aapke Shehar Ki Dukaan, Aapke Ghar Pe. A marketplace for the clothing stores in your own city.</p>
+        <p style="max-width:300px;font-size:14px">Aapke Shehar Ki Dukaan, Aapke Ghar Pe. A marketplace for the clothing stores in your own city.</p>
       </div>
       <div><h5>Explore</h5><a href="shop.html">Shop</a><a href="index.html#how">How it works</a><a href="sellers.html">Sell on KapNiva</a><a href="index.html#faq">FAQ</a></div>
       <div><h5>Legal</h5><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="refund.html">Cancellation &amp; Refund</a><a href="delete-account.html">Delete Account</a></div>
@@ -56,6 +84,6 @@
   </div>
 </footer>
 <script src="script.js"></script>
-<script src="catalog.js"></script>
+<script src="contact.js"></script>
 </body>
 </html>
