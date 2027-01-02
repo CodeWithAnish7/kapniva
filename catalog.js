@@ -38,7 +38,7 @@ function firstColorImg(p){
 
 function shopCard(s){
   const logo = safeUrl(s.logo) ? `<img src="${esc(s.logo)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<div class="ph sm">K</div>`;
-  return `<a class="shop-card" href="store.html?id=${esc(safeId(s.id))}"><div class="sc-img">${logo}<span class="sc-ver">&#10003; Verified</span></div><div class="sc-body"><h3>${esc(s.name)}</h3><small>${esc(s.city||"")}${s.category?" &middot; "+esc(s.category):""}</small><div class="sc-foot"><span>${Number(s.productCount)||0} products</span><b>View store &rarr;</b></div></div></a>`;
+  return `<a class="shop-card" href="store.html?id=${esc(safeId(s.id))}"><div class="sc-img">${logo}<span class="sc-ver">&#10003; Verified</span></div><div class="sc-body"><h3>${esc(s.name)}</h3><small>${esc(s.city||"")}${s.category?" &middot; "+esc(s.category):""}</small><div class="sc-foot"><span>${Number(s.productCount)||0} product${Number(s.productCount)===1?"":"s"}</span><b>View store &rarr;</b></div></div></a>`;
 }
 
 // ----- popups -----
@@ -58,12 +58,12 @@ function showModal(html){lastFocus=document.activeElement;const m=ensureModal();
 
 function openApp(kind){
   const text = kind==="seller"
-    ? "Dukaan register karne ke liye KapNiva app download karein. Seller account app se hi banta hai. Verification ke baad aap products daal sakte hain."
-    : "Order karne ke liye KapNiva app use karein. Yahan browse karein, order app me hoga.";
+    ? "To register your store, download the KapNiva app. Seller accounts are created in the app only. After verification, you can add your products."
+    : "To place an order, use the KapNiva app. You can browse here, but orders are placed in the app.";
   showModal(`<span class="eyebrow">App required</span><h3 style="font-size:30px;margin-bottom:10px">Get the <em>KapNiva</em> app</h3>
     <p style="color:var(--soft);margin-bottom:20px">${text}</p>
     <span class="btn btn-soon" style="margin-bottom:14px">Play Store &middot; coming soon</span>
-    <p style="font-size:13px;color:var(--soft)">Launch ki khabar ke liye likhein: <a href="mailto:kapniva@gmail.com" style="color:var(--gold);text-decoration:underline">kapniva@gmail.com</a></p>`);
+    <p style="font-size:13px;color:var(--soft)">For launch news, write to us: <a href="mailto:kapniva@gmail.com" style="color:var(--gold);text-decoration:underline">kapniva@gmail.com</a></p>`);
 }
 
 function galleryHtml(imgs,name){
